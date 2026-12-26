@@ -1,8 +1,8 @@
-# 当前版本 正式版2.9.0
+# 当前版本 正式版2.9.1
 
-### [直接下载PDF文件(方便快捷无广告)](https://static.qinxr.cn/proj853/MTR2.9.0.pdf)
+### [直接下载PDF文件(方便快捷无广告)](https://static.qinxr.cn/proj853/artifacts/MTR2.9.1.pdf)
 ```
-https://static.qinxr.cn/proj853/MTR2.9.0.pdf
+https://static.qinxr.cn/proj853/artifacts/MTR2.9.1.pdf
 ```
 ### [前往"发行版"页面下载PDF文件](https://github.com/SierraQin/metro/releases)
 **前两项如在QQ/微信中打开可能会弹出QQ浏览器的广告，建议在浏览器中打开。**
@@ -16,6 +16,9 @@ https://pan.baidu.com/s/1Ph3KXdn3VK-wDQfWL82ymg
     
     
 # 更新日志
+##### 26-Jul-26 [正式版2.9.1](https://github.com/SierraQin/metro/releases/tag/2.9.1)
+- **U** 重新绘制地区边界标注
+- **U** 修改了一些瑕疵
 ##### 26-Jul-26 [正式版2.9.0](https://github.com/SierraQin/metro/releases/tag/2.9.0)
 - **A** 新增线路：M22线(平谷线)
 - **U** 更新了通州北关的站名
