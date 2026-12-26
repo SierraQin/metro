@@ -1,8 +1,8 @@
-# 当前版本 正式版2.8.0
-### [直接下载PDF文件(方便快捷无广告)](https://metro-1252278458.cos.ap-beijing.myqcloud.com/MTR/MTR2.8.0.pdf)
-本项下载使用腾讯云COS对象存储服务，每月费用约一般约十元，由作者自费提供。
+# 当前版本 正式版2.9.0
+
+### [直接下载PDF文件(方便快捷无广告)](https://static.qinxr.cn/proj853/MTR2.9.0.pdf)
 ```
-https://metro-1252278458.cos.ap-beijing.myqcloud.com/MTR/MTR2.8.0.pdf
+https://static.qinxr.cn/proj853/MTR2.9.0.pdf
 ```
 ### [前往"发行版"页面下载PDF文件](https://github.com/SierraQin/metro/releases)
 **前两项如在QQ/微信中打开可能会弹出QQ浏览器的广告，建议在浏览器中打开。**
@@ -16,6 +16,12 @@ https://pan.baidu.com/s/1Ph3KXdn3VK-wDQfWL82ymg
     
     
 # 更新日志
+##### 26-Jul-26 [正式版2.9.0](https://github.com/SierraQin/metro/releases/tag/2.9.0)
+- **A** 新增线路：M22线(平谷线)
+- **U** 更新了通州北关的站名
+- **U** 红庙、运河商务区、北运河东站位微调
+- **R** 取消了部分线路大标号道岔的特殊样式
+- **U** 修改了一些瑕疵
 ##### 14-Jul-26 [正式版2.8.0](https://github.com/SierraQin/metro/releases/tag/2.8.0)
 - **U** 更换授权协议为CC0 1.0 通用授权协议
 - **U** 更新通运门的状态标注
@@ -33,7 +39,7 @@ https://pan.baidu.com/s/1Ph3KXdn3VK-wDQfWL82ymg
 - **F** 规范联络线国铁线路名称
 - **U** 修改了一些瑕疵
 ##### 29-Dec-25 [正式版2.7.0](https://github.com/SierraQin/metro/releases/tag/2.7.0)
-- **U** 新增线路：M13扩能提升线(18号线)、M17中段、M6南延线
+- **A** 新增线路：M13扩能提升线(18号线)、M17中段、M6南延线
 - **U** 更新了大红门、福寿岭的状态及标注
 - **F** 修改了车公庄、金台路的错误
 - **U** 修改了一些瑕疵

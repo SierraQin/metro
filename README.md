@@ -23,6 +23,7 @@ https://sierraqin.github.io/metro
 ### 作者信息
 - QQ号 6468085
 - 微博 [@SierraQin](http://weibo.com/u/5705742986)
+- Bilibili [@SierraQin](https://space.bilibili.com/509423918)
 - 地铁族 宋家庄停车场(uid: 535347)
 - 电子邮箱 sierra@qinxr.cn
 
@@ -31,11 +32,11 @@ https://sierraqin.github.io/metro
 
 ### 版本信息
 ##### 正式版
-- 版本号：2.8.0
+- 版本号：2.9.0
 - 版本类型：正式版(发布)
 - 更新日志：[点我查看](https://github.com/SierraQin/metro/blob/master/docs/changeLog.md)
-- 上传日期：14-Jul-26
-- 下次更新：预计不晚于31-Jan-27
+- 上传日期：26-Dec-26
+- 下次更新：预计不晚于31-Jan-28
 
 
 ### 说明
@@ -83,4 +84,4 @@ $ git config core.autocrlf false
 仓库中的SVG格式文件一般存在尚未完成的内容，容易出现版面错乱等现象，不建议普通读者下载。
 - [前往"发行版"页面下载PDF文件](https://github.com/SierraQin/metro/releases)
 - [查看更新日志并下载PDF文件](https://github.com/SierraQin/metro/blob/master/docs/changeLog.md)
-- [备用链接](https://static.qinxr.cn/proj853/MTR2.8.0.pdf)
+- [备用链接](https://static.qinxr.cn/proj853/MTR2.9.0.pdf)
